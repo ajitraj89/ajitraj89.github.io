@@ -1,0 +1,71 @@
+{
+  "updated_at": "2027-01-01 15:00 IST",
+  "source": "growpoultry.in (Backup: All-India Broiler Lifting Rates)",
+  "zones": {
+    "Uttar Pradesh": {
+      "Gorakhpur": { "lifting": 112, "wholesale": 127, "retail": 177, "category": "Medium/Big" },
+      "Lucknow": { "lifting": 114, "wholesale": 129, "retail": 179, "category": "Medium/Big" },
+      "Varanasi": { "lifting": 110, "wholesale": 125, "retail": 175, "category": "Medium/Big" },
+      "Kanpur": { "lifting": 115, "wholesale": 130, "retail": 180, "category": "Big" }
+    },
+    "Bihar": {
+      "Patna": { "lifting": 118, "wholesale": 133, "retail": 183, "category": "Medium/Big" },
+      "Muzaffarpur": { "lifting": 116, "wholesale": 131, "retail": 181, "category": "Medium/Big" }
+    },
+    "West Bengal": {
+      "Kolkata": { "lifting": 120, "wholesale": 135, "retail": 185, "category": "Standard" },
+      "Siliguri": { "lifting": 122, "wholesale": 137, "retail": 187, "category": "Medium/Big" }
+    },
+    "Maharashtra": {
+      "Pune": { "lifting": 106, "wholesale": 121, "retail": 171, "category": "Medium/Big" },
+      "Mumbai": { "lifting": 108, "wholesale": 123, "retail": 173, "category": "Big" },
+      "Nagpur": { "lifting": 105, "wholesale": 120, "retail": 170, "category": "Standard" }
+    },
+    "Andhra Pradesh": {
+      "Vijayawada": { "lifting": 104, "wholesale": 119, "retail": 169, "category": "Medium/Big" },
+      "Visakhapatnam": { "lifting": 107, "wholesale": 122, "retail": 172, "category": "Standard" }
+    },
+    "Telangana": {
+      "Hyderabad": { "lifting": 105, "wholesale": 120, "retail": 170, "category": "Medium/Big" }
+    },
+    "Tamil Nadu": {
+      "Chennai": { "lifting": 110, "wholesale": 125, "retail": 175, "category": "Standard" },
+      "Namakkal": { "lifting": 102, "wholesale": 117, "retail": 167, "category": "Big" }
+    },
+    "Karnataka": {
+      "Bengaluru": { "lifting": 109, "wholesale": 124, "retail": 174, "category": "Medium/Big" }
+    },
+    "Madhya Pradesh": {
+      "Bhopal": { "lifting": 104, "wholesale": 119, "retail": 169, "category": "Medium/Big" },
+      "Indore": { "lifting": 106, "wholesale": 121, "retail": 171, "category": "Standard" }
+    },
+    "Gujarat": {
+      "Ahmedabad": { "lifting": 111, "wholesale": 126, "retail": 176, "category": "Medium/Big" }
+    },
+    "Punjab": {
+      "Ludhiana": { "lifting": 108, "wholesale": 123, "retail": 173, "category": "Small/Tandoori" }
+    },
+    "Haryana": {
+      "Karnal": { "lifting": 109, "wholesale": 124, "retail": 174, "category": "Small/Tandoori" },
+      "Gurugram": { "lifting": 112, "wholesale": 127, "retail": 177, "category": "Medium/Big" }
+    },
+    "Delhi": {
+      "Ghazipur": { "lifting": 113, "wholesale": 128, "retail": 178, "category": "Small/Tandoori" }
+    },
+    "Odisha": {
+      "Bhubaneswar": { "lifting": 116, "wholesale": 131, "retail": 181, "category": "Medium/Big" }
+    },
+    "Assam": {
+      "Guwahati": { "lifting": 125, "wholesale": 140, "retail": 190, "category": "Medium/Big" }
+    },
+    "Rajasthan": {
+      "Jaipur": { "lifting": 110, "wholesale": 125, "retail": 175, "category": "Standard" }
+    },
+    "Chhattisgarh": {
+      "Raipur": { "lifting": 107, "wholesale": 122, "retail": 172, "category": "Medium/Big" }
+    },
+    "Jharkhand": {
+      "Ranchi": { "lifting": 117, "wholesale": 132, "retail": 182, "category": "Medium/Big" }
+    }
+  }
+}
