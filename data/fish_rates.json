@@ -1,0 +1,220 @@
+{
+  "updated_at": "2027-01-01 14:30 IST",
+  "source": "NFDB FMPIS",
+  "zones": {
+    "Andhra Pradesh": {
+      "Vijayawada": {
+        "Rohu": { "wholesale": 150, "retail": 195 },
+        "Catla": { "wholesale": 160, "retail": 210 },
+        "Mrigal": { "wholesale": 145, "retail": 190 },
+        "Silver Carp": { "wholesale": 120, "retail": 165 },
+        "Grass Carp": { "wholesale": 130, "retail": 175 },
+        "Bighead": { "wholesale": 125, "retail": 170 },
+        "Singhi": { "wholesale": 340, "retail": 420 },
+        "Magur": { "wholesale": 300, "retail": 380 },
+        "Pangasius": { "wholesale": 110, "retail": 150 },
+        "Rupchanda": { "wholesale": 135, "retail": 180 }
+      },
+      "Visakhapatnam": {
+        "Rohu": { "wholesale": 155, "retail": 200 },
+        "Catla": { "wholesale": 165, "retail": 215 },
+        "Mrigal": { "wholesale": 150, "retail": 195 },
+        "Silver Carp": { "wholesale": 125, "retail": 170 },
+        "Grass Carp": { "wholesale": 135, "retail": 180 },
+        "Bighead": { "wholesale": 130, "retail": 175 },
+        "Singhi": { "wholesale": 350, "retail": 430 },
+        "Magur": { "wholesale": 310, "retail": 390 },
+        "Pangasius": { "wholesale": 115, "retail": 155 },
+        "Rupchanda": { "wholesale": 140, "retail": 185 }
+      }
+    },
+    "Assam": {
+      "Guwahati": {
+        "Rohu": { "wholesale": 185, "retail": 240 },
+        "Catla": { "wholesale": 195, "retail": 250 },
+        "Mrigal": { "wholesale": 175, "retail": 225 },
+        "Silver Carp": { "wholesale": 145, "retail": 190 },
+        "Grass Carp": { "wholesale": 155, "retail": 205 },
+        "Bighead": { "wholesale": 150, "retail": 195 },
+        "Singhi": { "wholesale": 420, "retail": 520 },
+        "Magur": { "wholesale": 380, "retail": 470 },
+        "Pangasius": { "wholesale": 135, "retail": 180 },
+        "Rupchanda": { "wholesale": 165, "retail": 215 }
+      }
+    },
+    "Bihar": {
+      "Muzaffarpur": {
+        "Rohu": { "wholesale": 165, "retail": 215 },
+        "Catla": { "wholesale": 175, "retail": 225 },
+        "Mrigal": { "wholesale": 155, "retail": 205 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 370, "retail": 460 },
+        "Magur": { "wholesale": 330, "retail": 410 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 150, "retail": 195 }
+      },
+      "Patna": {
+        "Rohu": { "wholesale": 170, "retail": 220 },
+        "Catla": { "wholesale": 180, "retail": 230 },
+        "Mrigal": { "wholesale": 160, "retail": 210 },
+        "Silver Carp": { "wholesale": 135, "retail": 180 },
+        "Grass Carp": { "wholesale": 145, "retail": 190 },
+        "Bighead": { "wholesale": 140, "retail": 185 },
+        "Singhi": { "wholesale": 380, "retail": 470 },
+        "Magur": { "wholesale": 340, "retail": 420 },
+        "Pangasius": { "wholesale": 125, "retail": 165 },
+        "Rupchanda": { "wholesale": 155, "retail": 200 }
+      }
+    },
+    "Delhi": {
+      "Ghazipur": {
+        "Rohu": { "wholesale": 165, "retail": 220 },
+        "Catla": { "wholesale": 175, "retail": 230 },
+        "Mrigal": { "wholesale": 155, "retail": 205 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 390, "retail": 480 },
+        "Magur": { "wholesale": 345, "retail": 430 },
+        "Pangasius": { "wholesale": 120, "retail": 165 },
+        "Rupchanda": { "wholesale": 150, "retail": 195 }
+      }
+    },
+    "Gujarat": {
+      "Ahmedabad": {
+        "Rohu": { "wholesale": 160, "retail": 210 },
+        "Catla": { "wholesale": 170, "retail": 220 },
+        "Mrigal": { "wholesale": 150, "retail": 200 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 360, "retail": 450 },
+        "Magur": { "wholesale": 320, "retail": 400 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 145, "retail": 190 }
+      }
+    },
+    "Madhya Pradesh": {
+      "Bhopal": {
+        "Rohu": { "wholesale": 155, "retail": 205 },
+        "Catla": { "wholesale": 165, "retail": 215 },
+        "Mrigal": { "wholesale": 145, "retail": 195 },
+        "Silver Carp": { "wholesale": 125, "retail": 170 },
+        "Grass Carp": { "wholesale": 135, "retail": 180 },
+        "Bighead": { "wholesale": 130, "retail": 175 },
+        "Singhi": { "wholesale": 350, "retail": 440 },
+        "Magur": { "wholesale": 310, "retail": 390 },
+        "Pangasius": { "wholesale": 115, "retail": 155 },
+        "Rupchanda": { "wholesale": 140, "retail": 185 }
+      }
+    },
+    "Maharashtra": {
+      "Mumbai": {
+        "Rohu": { "wholesale": 175, "retail": 235 },
+        "Catla": { "wholesale": 185, "retail": 245 },
+        "Mrigal": { "wholesale": 165, "retail": 220 },
+        "Silver Carp": { "wholesale": 140, "retail": 185 },
+        "Grass Carp": { "wholesale": 150, "retail": 200 },
+        "Bighead": { "wholesale": 145, "retail": 190 },
+        "Singhi": { "wholesale": 400, "retail": 500 },
+        "Magur": { "wholesale": 350, "retail": 440 },
+        "Pangasius": { "wholesale": 130, "retail": 175 },
+        "Rupchanda": { "wholesale": 160, "retail": 210 }
+      },
+      "Nagpur": {
+        "Rohu": { "wholesale": 160, "retail": 210 },
+        "Catla": { "wholesale": 170, "retail": 220 },
+        "Mrigal": { "wholesale": 150, "retail": 200 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 360, "retail": 450 },
+        "Magur": { "wholesale": 320, "retail": 400 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 145, "retail": 190 }
+      }
+    },
+    "Odisha": {
+      "Bhubaneswar": {
+        "Rohu": { "wholesale": 165, "retail": 215 },
+        "Catla": { "wholesale": 175, "retail": 225 },
+        "Mrigal": { "wholesale": 155, "retail": 205 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 370, "retail": 460 },
+        "Magur": { "wholesale": 330, "retail": 410 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 150, "retail": 195 }
+      }
+    },
+    "Tamil Nadu": {
+      "Chennai": {
+        "Rohu": { "wholesale": 165, "retail": 220 },
+        "Catla": { "wholesale": 175, "retail": 230 },
+        "Mrigal": { "wholesale": 155, "retail": 205 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 370, "retail": 460 },
+        "Magur": { "wholesale": 330, "retail": 415 },
+        "Pangasius": { "wholesale": 125, "retail": 165 },
+        "Rupchanda": { "wholesale": 150, "retail": 195 }
+      }
+    },
+    "Uttar Pradesh": {
+      "Gorakhpur": {
+        "Rohu": { "wholesale": 160, "retail": 210 },
+        "Catla": { "wholesale": 170, "retail": 220 },
+        "Mrigal": { "wholesale": 150, "retail": 200 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 360, "retail": 450 },
+        "Magur": { "wholesale": 320, "retail": 400 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 145, "retail": 190 }
+      },
+      "Lucknow": {
+        "Rohu": { "wholesale": 165, "retail": 215 },
+        "Catla": { "wholesale": 175, "retail": 225 },
+        "Mrigal": { "wholesale": 155, "retail": 205 },
+        "Silver Carp": { "wholesale": 135, "retail": 180 },
+        "Grass Carp": { "wholesale": 145, "retail": 190 },
+        "Bighead": { "wholesale": 140, "retail": 185 },
+        "Singhi": { "wholesale": 375, "retail": 465 },
+        "Magur": { "wholesale": 335, "retail": 415 },
+        "Pangasius": { "wholesale": 125, "retail": 165 },
+        "Rupchanda": { "wholesale": 150, "retail": 195 }
+      },
+      "Varanasi": {
+        "Rohu": { "wholesale": 160, "retail": 210 },
+        "Catla": { "wholesale": 170, "retail": 220 },
+        "Mrigal": { "wholesale": 150, "retail": 200 },
+        "Silver Carp": { "wholesale": 130, "retail": 175 },
+        "Grass Carp": { "wholesale": 140, "retail": 185 },
+        "Bighead": { "wholesale": 135, "retail": 180 },
+        "Singhi": { "wholesale": 365, "retail": 455 },
+        "Magur": { "wholesale": 325, "retail": 405 },
+        "Pangasius": { "wholesale": 120, "retail": 160 },
+        "Rupchanda": { "wholesale": 145, "retail": 190 }
+      }
+    },
+    "West Bengal": {
+      "Kolkata": {
+        "Rohu": { "wholesale": 175, "retail": 230 },
+        "Catla": { "wholesale": 185, "retail": 245 },
+        "Mrigal": { "wholesale": 165, "retail": 215 },
+        "Silver Carp": { "wholesale": 135, "retail": 180 },
+        "Grass Carp": { "wholesale": 145, "retail": 190 },
+        "Bighead": { "wholesale": 140, "retail": 185 },
+        "Singhi": { "wholesale": 410, "retail": 510 },
+        "Magur": { "wholesale": 360, "retail": 450 },
+        "Pangasius": { "wholesale": 125, "retail": 165 },
+        "Rupchanda": { "wholesale": 155, "retail": 205 }
+      }
+    }
+  }
+}
