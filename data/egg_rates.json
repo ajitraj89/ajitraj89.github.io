@@ -1,0 +1,31 @@
+{
+  "updated_at": "2027-01-01 15:38 IST",
+  "source": "NECC (e2necc.com)",
+  "zones": {
+    "Uttar Pradesh": {
+      "Lucknow": { "per_egg": 5.85, "per_100": 585, "per_tray": 176, "change": 0 },
+      "Varanasi": { "per_egg": 5.90, "per_100": 590, "per_tray": 177, "change": 0 },
+      "Gorakhpur": { "per_egg": 5.95, "per_100": 595, "per_tray": 179, "change": 0 }
+    },
+    "Bihar": {
+      "Patna": { "per_egg": 5.95, "per_100": 595, "per_tray": 179, "change": 0 },
+      "Muzaffarpur": { "per_egg": 5.90, "per_100": 590, "per_tray": 177, "change": 0 }
+    },
+    "Haryana": {
+      "Barwala": { "per_egg": 5.45, "per_100": 545, "per_tray": 164, "change": 0 }
+    },
+    "Tamil Nadu": {
+      "Namakkal": { "per_egg": 5.30, "per_100": 530, "per_tray": 159, "change": 0 }
+    },
+    "Telangana": {
+      "Hyderabad": { "per_egg": 5.35, "per_100": 535, "per_tray": 161, "change": 0 }
+    },
+    "Maharashtra": {
+      "Pune": { "per_egg": 5.65, "per_100": 565, "per_tray": 170, "change": 0 },
+      "Mumbai": { "per_egg": 5.85, "per_100": 585, "per_tray": 176, "change": 0 }
+    },
+    "West Bengal": {
+      "Kolkata": { "per_egg": 6.10, "per_100": 610, "per_tray": 183, "change": 0 }
+    }
+  }
+}
