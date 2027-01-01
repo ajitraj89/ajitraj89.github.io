@@ -1,0 +1,52 @@
+{
+  "last_updated": "2026-04-06",
+  "currency": "INR",
+  "unit": "per kg",
+  "rates": [
+    {
+      "name": "Rohu",
+      "hindi_name": "रोहू",
+      "rate": 160
+    },
+    {
+      "name": "Catla",
+      "hindi_name": "कतला",
+      "rate": 180
+    },
+    {
+      "name": "Mrigal",
+      "hindi_name": "मृगल",
+      "rate": 150
+    },
+    {
+      "name": "Grass Carp",
+      "hindi_name": "ग्रास कार्प",
+      "rate": 140
+    },
+    {
+      "name": "Silver Carp",
+      "hindi_name": "सिल्वर कार्प",
+      "rate": 120
+    },
+    {
+      "name": "Bighead",
+      "hindi_name": "बिगहेड",
+      "rate": 110
+    },
+    {
+      "name": "Singhi",
+      "hindi_name": "सिंघी",
+      "rate": 380
+    },
+    {
+      "name": "Deshi Magur",
+      "hindi_name": "देसी मांगुर",
+      "rate": 420
+    },
+    {
+      "name": "Roopchand",
+      "hindi_name": "रूपचंद",
+      "rate": 130
+    }
+  ]
+}
