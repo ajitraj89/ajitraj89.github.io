@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:49 IST",
+  "updated_at": "2027-01-02 00:34 IST",
   "source": "NECC (e2necc.com)",
   "zones": {
     "Andhra Pradesh": {
@@ -8,24 +8,24 @@
         "per_100": 615,
         "per_tray": 184.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Vijayawada": {
         "per_egg": 6.3,
         "per_100": 630,
         "per_tray": 189.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "W.Godavari": {
         "per_egg": 6.15,
         "per_100": 615,
         "per_tray": 184.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Bihar": {
@@ -34,8 +34,8 @@
         "per_100": 655,
         "per_tray": 196.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Chhattisgarh": {
@@ -44,8 +44,8 @@
         "per_100": 620,
         "per_tray": 186.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Delhi": {
@@ -54,8 +54,8 @@
         "per_100": 665,
         "per_tray": 199.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Haryana": {
@@ -64,8 +64,8 @@
         "per_100": 590,
         "per_tray": 177.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Jharkhand": {
@@ -74,8 +74,8 @@
         "per_100": 667,
         "per_tray": 200.1,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Karnataka": {
@@ -84,24 +84,24 @@
         "per_100": 665,
         "per_tray": 199.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Hospet": {
         "per_egg": 6.05,
         "per_100": 605,
         "per_tray": 181.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Mysuru": {
         "per_egg": 6.5,
         "per_100": 650,
         "per_tray": 195.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Madhya Pradesh": {
@@ -110,24 +110,24 @@
         "per_100": 610,
         "per_tray": 183.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Bhopal": {
         "per_egg": 6.3,
         "per_100": 630,
         "per_tray": 189.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Indore (CC)": {
         "per_egg": 6.2,
         "per_100": 620,
         "per_tray": 186.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Maharashtra": {
@@ -136,24 +136,24 @@
         "per_100": 660,
         "per_tray": 198.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Pune": {
         "per_egg": 6.6,
         "per_100": 660,
         "per_tray": 198.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Nagpur": {
         "per_egg": 6.3,
         "per_100": 630,
         "per_tray": 189.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Other States": {
@@ -162,24 +162,24 @@
         "per_100": 640,
         "per_tray": 192.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Chittoor": {
         "per_egg": 6.38,
         "per_100": 638,
         "per_tray": 191.4,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Muzaffurpur (CC)": {
         "per_egg": 6.55,
         "per_100": 655,
         "per_tray": 196.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Punjab": {
@@ -188,8 +188,8 @@
         "per_100": 607,
         "per_tray": 182.1,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Rajasthan": {
@@ -198,8 +198,8 @@
         "per_100": 600,
         "per_tray": 180.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Tamil Nadu": {
@@ -208,8 +208,8 @@
         "per_100": 645,
         "per_tray": 193.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Telangana": {
@@ -218,8 +218,8 @@
         "per_100": 612,
         "per_tray": 183.6,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "Uttar Pradesh": {
@@ -228,32 +228,32 @@
         "per_100": 700,
         "per_tray": 210.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Kanpur (CC)": {
         "per_egg": 6.67,
         "per_100": 667,
         "per_tray": 200.1,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Lucknow (CC)": {
         "per_egg": 6.9,
         "per_100": 690,
         "per_tray": 207.0,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       },
       "Varanasi (CC)": {
         "per_egg": 6.81,
         "per_100": 681,
         "per_tray": 204.3,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     },
     "West Bengal": {
@@ -262,8 +262,8 @@
         "per_100": 685,
         "per_tray": 205.5,
         "change": 0,
-        "date": "2027-01-01",
-        "label": "01 Jan 2027"
+        "date": "2027-01-02",
+        "label": "02 Jan 2027"
       }
     }
   }
