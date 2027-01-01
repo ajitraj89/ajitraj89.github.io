@@ -1,31 +1,212 @@
 {
-  "updated_at": "2027-01-01 15:38 IST",
+  "updated_at": "2027-01-01 16:12 IST",
   "source": "NECC (e2necc.com)",
   "zones": {
-    "Uttar Pradesh": {
-      "Lucknow": { "per_egg": 5.85, "per_100": 585, "per_tray": 176, "change": 0 },
-      "Varanasi": { "per_egg": 5.90, "per_100": 590, "per_tray": 177, "change": 0 },
-      "Gorakhpur": { "per_egg": 5.95, "per_100": 595, "per_tray": 179, "change": 0 }
+    "Andhra Pradesh": {
+      "E.Godavari": {
+        "per_egg": 6.15,
+        "per_100": 615,
+        "per_tray": 184.5,
+        "change": 0
+      },
+      "Vijayawada": {
+        "per_egg": 6.3,
+        "per_100": 630,
+        "per_tray": 189.0,
+        "change": 0
+      },
+      "W.Godavari": {
+        "per_egg": 6.15,
+        "per_100": 615,
+        "per_tray": 184.5,
+        "change": 0
+      }
     },
     "Bihar": {
-      "Patna": { "per_egg": 5.95, "per_100": 595, "per_tray": 179, "change": 0 },
-      "Muzaffarpur": { "per_egg": 5.90, "per_100": 590, "per_tray": 177, "change": 0 }
+      "Patna": {
+        "per_egg": 6.55,
+        "per_100": 655,
+        "per_tray": 196.5,
+        "change": 0
+      }
+    },
+    "Chhattisgarh": {
+      "Raipur": {
+        "per_egg": 6.2,
+        "per_100": 620,
+        "per_tray": 186.0,
+        "change": 0
+      }
+    },
+    "Delhi": {
+      "Delhi (CC)": {
+        "per_egg": 6.65,
+        "per_100": 665,
+        "per_tray": 199.5,
+        "change": 0
+      }
     },
     "Haryana": {
-      "Barwala": { "per_egg": 5.45, "per_100": 545, "per_tray": 164, "change": 0 }
+      "Barwala": {
+        "per_egg": 5.9,
+        "per_100": 590,
+        "per_tray": 177.0,
+        "change": 0
+      }
     },
-    "Tamil Nadu": {
-      "Namakkal": { "per_egg": 5.30, "per_100": 530, "per_tray": 159, "change": 0 }
+    "Jharkhand": {
+      "Ranchi  (CC)": {
+        "per_egg": 6.67,
+        "per_100": 667,
+        "per_tray": 200.1,
+        "change": 0
+      }
     },
-    "Telangana": {
-      "Hyderabad": { "per_egg": 5.35, "per_100": 535, "per_tray": 161, "change": 0 }
+    "Karnataka": {
+      "Bengaluru (CC)": {
+        "per_egg": 6.65,
+        "per_100": 665,
+        "per_tray": 199.5,
+        "change": 0
+      },
+      "Hospet": {
+        "per_egg": 6.05,
+        "per_100": 605,
+        "per_tray": 181.5,
+        "change": 0
+      },
+      "Mysuru": {
+        "per_egg": 6.5,
+        "per_100": 650,
+        "per_tray": 195.0,
+        "change": 0
+      }
+    },
+    "Madhya Pradesh": {
+      "Jabalpur": {
+        "per_egg": 6.1,
+        "per_100": 610,
+        "per_tray": 183.0,
+        "change": 0
+      },
+      "Bhopal": {
+        "per_egg": 6.3,
+        "per_100": 630,
+        "per_tray": 189.0,
+        "change": 0
+      },
+      "Indore (CC)": {
+        "per_egg": 6.2,
+        "per_100": 620,
+        "per_tray": 186.0,
+        "change": 0
+      }
     },
     "Maharashtra": {
-      "Pune": { "per_egg": 5.65, "per_100": 565, "per_tray": 170, "change": 0 },
-      "Mumbai": { "per_egg": 5.85, "per_100": 585, "per_tray": 176, "change": 0 }
+      "Mumbai (CC)": {
+        "per_egg": 6.6,
+        "per_100": 660,
+        "per_tray": 198.0,
+        "change": 0
+      },
+      "Pune": {
+        "per_egg": 6.6,
+        "per_100": 660,
+        "per_tray": 198.0,
+        "change": 0
+      },
+      "Nagpur": {
+        "per_egg": 6.3,
+        "per_100": 630,
+        "per_tray": 189.0,
+        "change": 0
+      }
+    },
+    "Other States": {
+      "Brahmapur (OD)": {
+        "per_egg": 6.4,
+        "per_100": 640,
+        "per_tray": 192.0,
+        "change": 0
+      },
+      "Chittoor": {
+        "per_egg": 6.38,
+        "per_100": 638,
+        "per_tray": 191.4,
+        "change": 0
+      },
+      "Muzaffurpur (CC)": {
+        "per_egg": 6.55,
+        "per_100": 655,
+        "per_tray": 196.5,
+        "change": 0
+      }
+    },
+    "Punjab": {
+      "Ludhiana": {
+        "per_egg": 6.07,
+        "per_100": 607,
+        "per_tray": 182.1,
+        "change": 0
+      }
+    },
+    "Rajasthan": {
+      "Ajmer": {
+        "per_egg": 6.0,
+        "per_100": 600,
+        "per_tray": 180.0,
+        "change": 0
+      }
+    },
+    "Tamil Nadu": {
+      "Chennai (CC)": {
+        "per_egg": 6.45,
+        "per_100": 645,
+        "per_tray": 193.5,
+        "change": 0
+      }
+    },
+    "Telangana": {
+      "Warangal": {
+        "per_egg": 6.12,
+        "per_100": 612,
+        "per_tray": 183.6,
+        "change": 0
+      }
+    },
+    "Uttar Pradesh": {
+      "Allahabad (CC)": {
+        "per_egg": 7.0,
+        "per_100": 700,
+        "per_tray": 210.0,
+        "change": 0
+      },
+      "Kanpur (CC)": {
+        "per_egg": 6.67,
+        "per_100": 667,
+        "per_tray": 200.1,
+        "change": 0
+      },
+      "Lucknow (CC)": {
+        "per_egg": 6.9,
+        "per_100": 690,
+        "per_tray": 207.0,
+        "change": 0
+      },
+      "Varanasi (CC)": {
+        "per_egg": 6.81,
+        "per_100": 681,
+        "per_tray": 204.3,
+        "change": 0
+      }
     },
     "West Bengal": {
-      "Kolkata": { "per_egg": 6.10, "per_100": 610, "per_tray": 183, "change": 0 }
+      "Kolkata (WB)": {
+        "per_egg": 6.85,
+        "per_100": 685,
+        "per_tray": 205.5,
+        "change": 0
+      }
     }
   }
 }
