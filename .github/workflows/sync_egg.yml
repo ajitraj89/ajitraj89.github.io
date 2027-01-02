@@ -2,8 +2,7 @@ name: Sync All-India Egg Rates
 
 on:
   schedule:
-    - cron: '45 5 * * *'
-    - cron: '45 11 * * *'
+    - cron: '0 1-17 * * *'
   workflow_dispatch:
 
 permissions:
